@@ -1,0 +1,1301 @@
+ body {
+        background-color: #f5f7fb;
+        font-family: Arial, sans-serif;
+        color: #142b50;
+        margin: 0;
+        padding: 30px;
+    }
+
+    h1 {
+        color: #062653;
+    }
+
+    h2 {
+    color: #062653;
+}
+
+.slogan {
+    color: #D6A32D;
+    font-weight: bold;
+}
+
+    p {
+        font-size: 17px;
+    }
+    nav {
+    background-color: #062653;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f5b52e;
+}
+
+/* TOP HEADER */
+.top-header {
+    background-color: white;
+    padding: 20px 5%;
+    display: grid;
+    grid-template-columns: 150px 1fr 1.5fr;
+    align-items: start;
+    gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.company-name {
+    color: #062653;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.company-tagline {
+    color: #c99a2e;
+    font-size: 15px;
+    margin-top: 5px;
+}
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    max-width: 520px;
+    color: #062653;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 8px;
+    width: 100%;
+    align-items: start;
+}
+
+.contact-row strong {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.contact-row span {
+    text-align: left;
+}
+/* NAVIGATION MENU */
+.navbar {
+    
+    background-color: #062653;
+    padding: 14px 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    white-space: nowrap;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: -35px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px
+}
+
+.navbar a:hover {
+    color: #c99a2e;
+}
+/* PRODUCTS AND SERVICES SECTION */
+.products {
+    padding: 50px 6%;
+    background-color: #f5f7fa;
+    text-align: center;
+}
+
+.products h2 {
+    color: #062653;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.products-intro {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #062653;
+    font-size: 19px;
+    margin: 18px 12px 10px;
+}
+
+.product-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 0 15px 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-card img {
+        height: 160px;
+    }
+
+    .products h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* CGL PRODUCT CARD REFINEMENT */
+
+.product-card {
+    background: #ffffff;
+    border: 1px solid #e2e6ed;
+    border-bottom: 3px solid #d6a52b;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(6, 38, 83, 0.08);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(6, 38, 83, 0.15);
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #062653;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 18px 15px 10px;
+}
+
+.product-card p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 0 15px 20px;
+}
+/* EQUAL HEIGHT FOR ALL CGL SERVICE CARDS */
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    min-height: 48px;
+}
+
+.product-card p {
+    flex-grow: 1;
+}
+.logo {
+    width: 120px;
+    height: 100px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* PROFESSIONAL CGL WEBSITE HEADER */
+
+.top-header {
+    display: grid;
+    grid-template-columns: 120px minmax(280px, 1fr) minmax(400px, 1.4fr);
+    align-items: start;
+    gap: 25px;
+    padding: 25px 35px;
+    background: #ffffff;
+    border-bottom: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* CGL LOGO */
+.top-header .logo {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* COMPANY BRANDING */
+.top-header .company-info {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: left;
+    min-width: 0;
+}
+
+.top-header .company-name {
+    color: #082653;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.top-header .company-tagline {
+    color: #9b7529;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.top-header .company-info p {
+    color: #082653;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+/* CONTACT INFORMATION */
+.top-header .contact-info {
+    grid-column: 3;
+    grid-row: 1;
+    width: 100%;
+    color: #082653;
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.top-header .contact-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin-bottom: 2px;
+}
+
+.top-header .contact-addresses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.top-header .contact-info strong {
+    color: #082653;
+    font-weight: 800;
+}
+/* CGL CONTACT DETAILS */
+.contact-info {
+    color: #062653;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-icon {
+    display: inline-block;
+    font-size: 17px;
+    font-weight: bold;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.contact-whatsapp {
+    color: #25D366;
+}
+/* MOBILE HEADER */
+@media (max-width: 850px) {
+    .top-header {
+        grid-template-columns: 90px 1fr;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .top-header .logo {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 115px;
+    height: 115px;
+    margin: 0;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+    .top-header .company-info {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .top-header .contact-info {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .top-header .contact-addresses {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-header .company-name {
+        font-size: 19px;
+    }
+
+    .top-header .company-tagline {
+        font-size: 12px;
+    }
+
+    .top-header .contact-top {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
+
+/* ALIGN CGL LOGO BESIDE COMPANY NAME */
+
+.top-header {
+    grid-template-columns: 190px minmax(360px, 1fr) minmax(500px, 1.5fr);
+}
+
+.top-header .logo {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+}
+
+.top-header .company-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+}
+
+.top-header {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    align-items: start;
+    gap: 20px;
+    padding: 30px 40px;
+    background: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* CGL HEADER LAYOUT CORRECTION */
+.top-header {
+    display: grid;
+    grid-template-columns: 120px minmax(300px, 1fr) minmax(480px, 1.4fr);
+    align-items: start;
+    gap: 22px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo {
+    grid-column: 1;
+    width: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    display: block;
+    width: 110px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.company-info {
+    grid-column: 2;
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+.company-name,
+.company-tagline {
+    display: block;
+    width: 100%;
+}
+
+.company-info p {
+    display: block;
+    margin-top: 18px;
+}
+
+.contact-info {
+    grid-column: 3;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.contact-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    align-items: center;
+    width: 100%;
+}
+
+.contact-addresses {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    margin-top: 0px;
+}
+
+.contact-addresses > div {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+
+
+/* =========================================
+   CGL HEADER - CLEAN APPROVED LAYOUT
+========================================= */
+
+.top-header {
+    display: grid;
+    grid-template-columns: 230px minmax(340px, 1fr) minmax(480px, 1.5fr);
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    padding: 18px 3%;
+    box-sizing: border-box;
+    background: #082653;
+}
+
+/* LEFT SECTION: LOGO */
+.top-header .logo {
+    grid-column: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 180px;
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    background: transparent;
+    isolation: isolate;
+}
+
+.top-header .logo::before {
+    content: "";
+    position: absolute;
+    inset: 0 12px 0 0;
+    background: #082653;
+    clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%);
+    z-index: -1;
+}
+
+.top-header .logo img {
+    display: block;
+    width:205px;
+    height: 105px;
+    max-width: 205px;
+    object-fit: contain;
+}
+
+/* MIDDLE SECTION: COMPANY IDENTITY */
+.top-header .company-info {
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-width: 0;
+    text-align: left;
+    gap: 7px;
+    background: #ffffff;
+padding: 12px;
+border-radius: 4px;
+height: 88.5%;
+align-self: stretch;
+}
+
+.top-header .company-name {
+    margin: 0;
+    color: #082653;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.top-header .company-tagline {
+    margin: 0;
+    color: #082653;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.35;
+    white-space: nowrap;
+}
+.top-header .company-slogan {
+    margin: 0;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #082653;
+}
+.top-header .company-info p {
+    margin: 0;
+    color: #c58b22;
+    font-size: 10px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* RIGHT SECTION: CONTACT DETAILS */
+.top-header .contact-info {
+    grid-column: 3;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    width: 100%;
+    color: #082653;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: left;
+    gap: 12px;
+    background: #ffffff;
+padding: 12px;
+border-radius: 4px;
+}
+
+/* PHONE, WHATSAPP AND EMAIL - ONE ROW */
+.top-header .contact-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+    margin: 0;
+}
+
+.top-header .contact-top > div {
+    min-width: 0;
+}
+
+.top-header .contact-top strong {
+    display: inline;
+    color: #082653;
+    white-space: nowrap;
+}
+
+.top-header .contact-top span {
+    overflow-wrap: anywhere;
+}
+
+/* HEAD OFFICE AND BRANCH OFFICE - ONE ROW */
+.top-header .contact-addresses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    width: 100%;
+    padding-top: 0px;
+    border-top: 1px solid #c58b22;
+}
+
+.top-header .contact-addresses > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.top-header .contact-addresses strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #082653;
+}
+
+/* RESPONSIVE TABLET LAYOUT */
+@media (max-width: 1100px) {
+    .top-header {
+    grid-template-columns: 130px 1fr 1fr;
+    gap: 15px;
+}
+
+    .top-header .logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .top-header .company-info {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .top-header .contact-info {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+}
+
+/* RESPONSIVE MOBILE LAYOUT */
+@media (max-width: 650px) {
+    .top-header {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .top-header .logo,
+    .top-header .company-info,
+    .top-header .contact-info {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .top-header .logo {
+        min-height: 100px;
+        height: 100%;
+        align-self: stetch; 
+    }
+
+    .top-header .company-info {
+        align-items: center;
+        text-align: center;
+    }
+
+    .top-header .company-name {
+        font-size: 21px;
+        white-space: normal;
+    }
+
+    .top-header .company-tagline {
+        white-space: normal;
+        text-align: center;
+    }
+
+    .top-header .contact-top {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .top-header .contact-addresses {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .top-header .contact-addresses {
+        grid-template-columns: 1fr;
+    }
+}
+/* FINAL HEADER POSITION FIX */
+.top-header {
+    display: grid !important;
+    grid-template-columns: 150px minmax(250px, 1fr) minmax(300px, 1fr) !important;
+    align-items: center !important;
+}
+
+.top-header .logo {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+}
+
+.top-header .company-info {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+}
+
+.top-header .contact-info {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+}
+.top-header .logo {
+    display: flex;
+    flex-direction: column;
+}
+.top-header .logo .brand-statement {
+    display: block;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+/* Brand statement beneath the CGL logo */
+.top-header .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.top-header .brand-statement {
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: 500;
+}.top-header .brand-statement {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 15px;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+
+.top-header .brand-statement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+}
+.top-header .brand-statement span {
+    display: block;
+    white-space: nowrap;
+}
+/* CGL BRAND STATEMENT - FINAL OVERRIDE */
+.top-header .logo .brand-statement {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    margin-top: 10px !important;
+    width: 100% !important;
+}
+
+.top-header .logo .brand-statement span {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* ==============================
+   CGL HOMEPAGE HERO SECTION
+================================ */
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    min-height: 350px;
+    background: #071b50;
+    overflow: hidden;
+}
+
+/* LEFT SIDE */
+
+.hero-left {
+    background: #071b50;
+    color: #ffffff;
+    padding: 35px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-left h3 {
+    font-size: 19px;
+    color: #ffffff;
+    border-bottom: 3px solid #f5b800;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.hero-left h1 {
+    font-size: 38px;
+    line-height: 1.12;
+    margin: 0 0 15px;
+    font-weight: 800;
+}
+
+.hero-left h1 span {
+    color: #ffc400;
+    display: block;
+}
+
+.hero-left p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    background: #ffc400;
+    color: #071b50;
+    padding: 13px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffc400;
+}
+
+/* RIGHT SIDE */
+
+.hero-right {
+    background: #ffffff;
+    color: #071b50;
+    padding: 35px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-right h2 {
+    font-size: 27px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.hero-right > h3 {
+    background: #ffc400;
+    color: #071b50;
+    padding: 12px;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.hero-services {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.hero-service {
+    padding: 10px 5px;
+    border-right: 1px solid #e2b000;
+}
+
+.hero-service:last-child {
+    border-right: none;
+}
+
+.hero-service span {
+    font-size: 35px;
+}
+
+.hero-service h4 {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.hero-audience {
+    background: #071b50;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 15px 5px;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+/* MOBILE DISPLAY */
+
+@media (max-width: 850px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-left {
+        padding: 30px 20px;
+    }
+
+    .hero-left h1 {
+        font-size: 30px;
+    }
+
+    .hero-right {
+        padding: 30px 15px;
+    }
+
+    .hero-services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-audience {
+        flex-wrap: wrap;
+    }
+}
+
+/* HERO SECTION TYPOGRAPHY CORRECTIONS */
+
+.hero-left h3 {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    white-space: nowrap !important;
+    letter-spacing: 0.3px;
+    border-bottom: 3px solid #ffc400;
+}
+
+.hero-left h1 {
+    color: #ffffff !important;
+    font-size: 30px !important;
+    line-height: 1.2 !important;
+    font-weight: 800 !important;
+}
+
+.hero-left h1 span {
+    color: #ffc400 !important;
+    display: block !important;
+    font-size: 34px !important;
+}
+
+.hero-left p {
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+}
+.hero-left h1 {
+    font-size: 28px !important;
+    line-height: 1.3 !important;
+}
+
+.hero-left h1 .main-heading {
+    display: block;
+    color: #ffffff !important;
+    font-size: 25px !important;
+    white-space: nowrap;
+}
+
+.hero-left h1 .delivery-heading {
+    display: block;
+    color: #ffc400 !important;
+    font-size: 32px !important;
+    white-space: nowrap;
+}
+
+/* PRODUCT AND SERVICE CATEGORY CARDS */
+
+.category-section {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    padding: 20px 15px;
+    background: #f5f5f5;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.category-card {
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.category-card img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    display: block;
+}
+
+.category-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 10px;
+    min-height: 65px;
+    background: #ffffff;
+}
+
+.category-info h3 {
+    color: #071b49;
+    font-size: 13px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.category-info a {
+    color: #d6a500;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* TABLET DISPLAY */
+@media (max-width: 1000px) {
+    .category-section {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOBILE DISPLAY */
+@media (max-width: 600px) {
+    .category-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Contact icon brand colors */
+.phone-icon {
+    color: #1877F2 !important;
+    margin-right: 6px;
+}
+
+.whatsapp-icon {
+    color: #25D366 !important;
+    margin-right: 6px;
+}
+
+.email-icon {
+    color: #EA4335 !important;
+    margin-right: 6px;
+}
+.cart-icon {
+    font-size: 19px;
+    color: #000000;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.hero-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+}
+
+.hero-buttons .hero-btn {
+    white-space: nowrap;
+}
+
+/* ABOUT US PAGE STYLING */
+
+.about-section {
+    background: #ffffff;
+    padding: 45px 5%;
+    color: #333333;
+    line-height: 1.8;
+}
+
+.about-section h1 {
+    color: #071b49;
+    font-size: 32px;
+    border-bottom: 3px solid #d6a500;
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+}
+
+.about-section h2 {
+    color: #071b49;
+    font-size: 25px;
+    margin-top: 35px;
+    margin-bottom: 12px;
+    border-left: 5px solid #d6a500;
+    padding-left: 12px;
+}
+
+.about-section h3 {
+    color: #b38600;
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.about-section p {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.about-section ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.about-section li {
+    margin-bottom: 8px;
+}
+
+.about-section strong {
+    color: #071b49;
+}
+
+.about-section footer {
+    border-top: 2px solid #d6a500;
+    margin-top: 40px;
+    padding-top: 20px;
+    color: #071b49;
+    font-weight: bold;
+}
+
+/* PRODUCTS PAGE CATEGORY CARDS */
+
+.product-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 25px 0;
+    width: 100%;
+}
+
+.product-category-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #d6a500;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+.product-category-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-category-card h3 {
+    color: #071b49;
+    font-size: 16px;
+    text-align: center;
+    padding: 12px 8px 5px;
+    margin: 0;
+}
+
+.product-category-card span {
+    color: #b58b00;
+    text-align: center;
+    font-weight: bold;
+    padding: 8px;
+}
+
+@media (max-width: 900px) {
+    .product-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .product-category-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PRODUCTS PAGE INTRODUCTION HEADER */
+.products-page .products-intro {
+    background-color: #071b49;
+    color: #ffffff;
+    padding: 25px 20px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 25px;
+}
+
+.products-page .products-intro h1 {
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.products-page .products-intro h2 {
+    color: #d6a32d;
+    margin-bottom: 10px;
+}
+
+.products-page .products-intro p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
