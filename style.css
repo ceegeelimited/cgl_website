@@ -1299,3 +1299,98 @@ border-radius: 4px;
     line-height: 1.5;
     margin-bottom: 0;
 }
+
+
+/* CGL PRODUCT CATALOGUE CARDS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.cgl-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.cgl-product-card > img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: #f8f8f8;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.cgl-product-info {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.cgl-product-info h3 {
+    color: #071b49;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0 0 10px;
+}
+
+.cgl-product-info p {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+.cgl-price-old {
+    color: #777;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+.cgl-price-current {
+    color: #071b49;
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.cgl-saving {
+    color: #178044;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 7px 0 16px;
+}
+
+.cgl-view-details {
+    display: block;
+    margin-top: auto;
+    padding: 13px;
+    text-align: center;
+    background: #071b49;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.cgl-view-details:hover {
+    background: #173d70;
+}
+
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cgl-product-card > img {
+        height: 230px;
+    }
+}
