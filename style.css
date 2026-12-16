@@ -1744,4 +1744,78 @@ footer p {
 }
 
 
+/* ========================================
+   CGL SPECIAL DEALS NEGOTIATION BANNER
+======================================== */
+
+.cgl-special-deals {
+    width: 94%;
+    max-width: 1400px;
+    margin: 18px auto 25px;
+    padding: 22px 25px;
+    background: #071b49;
+    border: 3px solid #d4af37;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.cgl-special-deals-content {
+    flex: 1;
+}
+
+.cgl-special-deals h2 {
+    margin: 0 0 8px;
+    color: #d4af37;
+    font-size: 25px;
+}
+
+.cgl-special-deals p {
+    margin: 0;
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.cgl-special-deals a {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #168b49;
+    color: #ffffff;
+    border-radius: 7px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.cgl-special-deals a:hover {
+    background: #116d39;
+}
+
+@media (max-width: 650px) {
+    .cgl-special-deals {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        padding: 20px 16px;
+    }
+
+    .cgl-special-deals h2 {
+        font-size: 21px;
+    }
+
+    .cgl-special-deals p {
+        font-size: 14px;
+    }
+
+    .cgl-special-deals a {
+        white-space: normal;
+    }
+}
+
 
