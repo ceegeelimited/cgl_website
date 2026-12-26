@@ -1815,4 +1815,33 @@ footer p {
     .cgl-special-deals a {
         white-space: normal;
     }
+ 
+/* =========================================
+   CGL MOBILE NAVIGATION FIX
+========================================= */
+
+@media (max-width: 768px) {
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 0;
+        padding: 8px 10px;
+        margin-top: 0;
+        width: 100%;
+        box-sizing: border-box;
+        white-space: normal;
+    }
+
+    .navbar a {
+        display: block;
+        padding: 12px 10px;
+        font-size: 14px;
+        text-align: center;
+        white-space: normal;
+        line-height: 1.4;
+    }
+}
+
 }
