@@ -1844,4 +1844,351 @@ footer p {
     }
 }
 
+/* =========================================
+   CGL FINAL MOBILE RESPONSIVE CORRECTION
+   Preserve desktop layout; adapt small screens
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Prevent page elements from exceeding phone width */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: clip;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    /* HEADER: stack logo, company details and contacts */
+    .top-header {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 15px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 18px 15px !important;
+        margin: 0 !important;
+        align-items: stretch !important;
+    }
+
+    .top-header .logo,
+    .top-header .company-info,
+    .top-header .contact-info {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .top-header .logo {
+        min-height: auto !important;
+        height: auto !important;
+        padding: 10px !important;
+        align-items: center !important;
+    }
+
+    .top-header .logo::before {
+        inset: 0 !important;
+        clip-path: none !important;
+        border-radius: 8px;
+    }
+
+    .top-header .logo img {
+        width: 180px !important;
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    .top-header .brand-statement {
+        width: 100% !important;
+        white-space: normal !important;
+        gap: 5px !important;
+    }
+
+    .top-header .brand-statement span {
+        white-space: normal !important;
+    }
+
+    .top-header .company-info {
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 15px !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .top-header .company-name {
+        font-size: clamp(18px, 5vw, 23px) !important;
+        line-height: 1.3 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+    }
+
+    .top-header .company-tagline {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+    }
+
+    .top-header .contact-info {
+        padding: 15px !important;
+        font-size: 13px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .top-header .contact-top {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 8px !important;
+        width: 100% !important;
+    }
+
+    .top-header .contact-top > div {
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .top-header .contact-top strong {
+        white-space: normal !important;
+    }
+
+    .top-header .contact-addresses {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+    /* NAVIGATION */
+    .navbar {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 8px !important;
+        white-space: normal !important;
+    }
+
+    .navbar a {
+        padding: 10px 9px !important;
+        font-size: 14px !important;
+        white-space: normal !important;
+        text-align: center;
+    }
+
+    /* SPECIAL DEALS */
+    .cgl-special-deals {
+        width: calc(100% - 24px) !important;
+        max-width: 100% !important;
+        margin: 18px auto !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        text-align: center;
+        padding: 20px 15px !important;
+    }
+
+    .cgl-special-deals h2 {
+        font-size: 21px !important;
+        line-height: 1.3;
+    }
+
+    .cgl-special-deals p {
+        overflow-wrap: anywhere;
+    }
+
+    .cgl-special-deals a {
+        width: 100%;
+        white-space: normal !important;
+    }
+
+    /* HERO: stack the two panels */
+    .hero-section {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        overflow: hidden;
+    }
+
+    .hero-left,
+    .hero-right {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        padding: 25px 18px !important;
+    }
+
+    .hero-left h3 {
+        font-size: 15px !important;
+        white-space: normal !important;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-left h1 {
+        font-size: clamp(23px, 6vw, 30px) !important;
+        line-height: 1.25 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-left h1 .main-heading,
+    .hero-left h1 .delivery-heading {
+        display: block !important;
+        font-size: inherit !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-left p {
+        font-size: 15px !important;
+        line-height: 1.6 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-buttons {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        flex-wrap: wrap !important;
+        width: 100% !important;
+        gap: 12px !important;
+    }
+
+    .hero-buttons .hero-btn {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+    }
+
+    /* SERVICES PANEL */
+    .hero-right h2 {
+        font-size: 23px !important;
+        line-height: 1.4;
+    }
+
+    .hero-right > h3 {
+        font-size: 19px !important;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+
+    .hero-service {
+        min-width: 0;
+        padding: 12px 5px;
+        border-right: none !important;
+        overflow-wrap: anywhere;
+    }
+
+    .hero-service h4 {
+        font-size: 13px !important;
+        line-height: 1.4;
+    }
+
+    .hero-audience {
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 12px;
+    }
+
+    /* CATEGORY CARDS */
+    .category-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 18px 12px !important;
+        gap: 12px !important;
+    }
+
+    .category-card {
+        min-width: 0;
+    }
+
+    .category-card img {
+        width: 100%;
+        height: 130px;
+        object-fit: cover;
+    }
+
+    .category-info {
+        min-width: 0;
+        flex-wrap: wrap;
+    }
+
+    .category-info h3 {
+        overflow-wrap: anywhere;
+    }
+
+    /* OTHER HOMEPAGE SECTIONS */
+    .welcome-section,
+    .about-section,
+    .products-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 25px 16px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .product-container {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .product-card {
+        min-width: 0;
+        width: 100%;
+    }
+
+    /* General safety for common page sections */
+    section,
+    header,
+    footer {
+        max-width: 100%;
+    }
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 380px) {
+
+    .category-section {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .top-header {
+        padding: 12px !important;
+    }
+
+    .hero-left,
+    .hero-right {
+        padding: 20px 14px !important;
+    }
+
+    .hero-services {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}
+ 
 }
