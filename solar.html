@@ -1,1 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="images/cgl_favicon_512.png">
+
+    <title>Solar Solutions | CORNETICAL GLOBAL LIMITED</title>
+
+    <meta name="description" content="CORNETICAL GLOBAL LIMITED provides solar energy consultation, system design, equipment supply, installation, testing and technical support for homes, businesses and institutions.">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+
+    /* =========================================
+       CGL SOLAR SOLUTIONS PAGE
+    ========================================= */
+
+    .solar-page {
+        --solar-navy: #071b49;
+        --solar-gold: #d5a52a;
+        --solar-white: #ffffff;
+
+        width: 100%;
+        color: #333;
+        overflow: hidden;
+    }
+
+    .solar-page * {
+        box-sizing: border-box;
+    }
+
+    .solar-page img {
+        display: block;
+        max-width: 100%;
+    }
+
+    .solar-container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .solar-label {
+        color: var(--solar-gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 15px;
+    }
+
+    .solar-section-label {
+        color: #b88a19;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+    }
+
+
+    /* =========================================
+       HERO SECTION
+    ========================================= */
+
+    .solar-hero {
+        background: var(--solar-navy);
+        color: white;
+        padding: 65px 0;
+    }
+
+    .solar-hero-content {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        align-items: center;
+        gap: 45px;
+    }
+
+    .solar-hero h1 {
+        font-size: clamp(32px, 4vw, 52px);
+        line-height: 1.15;
+        margin: 0 0 22px;
+        color: white;
+    }
+
+    .solar-hero h1 span {
+        color: var(--solar-gold);
+    }
+
+    .solar-hero p {
+        font-size: 15px;
+        line-height: 1.85;
+        color: #e0e6f1;
+        margin-bottom: 18px;
+    }
+
+    .solar-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 25px;
+    }
+
+    .solar-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 14px 22px;
+        background: var(--solar-gold);
+        color: var(--solar-navy);
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 13px;
+        border-radius: 5px;
+        transition: .3s ease;
+    }
+
+    .solar-btn:hover {
+        background: white;
+        color: var(--solar-navy);
+    }
+
+    .solar-btn-outline {
+        background: transparent;
+        border: 1px solid white;
+        color: white;
+    }
+
+    .solar-btn-outline:hover {
+        background: var(--solar-gold);
+        border-color: var(--solar-gold);
+        color: var(--solar-navy);
+    }
+
+    .solar-hero-image {
+        position: relative;
+        height: 430px;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
+    .solar-hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .solar-image-caption {
+        position: absolute;
+        bottom: 18px;
+        left: 18px;
+        right: 18px;
+        background: rgba(7, 27, 73, .92);
+        padding: 15px 18px;
+        border-left: 4px solid var(--solar-gold);
+        color: white;
+    }
+
+    .solar-image-caption strong {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 14px;
+    }
+
+    .solar-image-caption span {
+        font-size: 12px;
+        color: #e0e6f1;
+    }
+
+
+    /* =========================================
+       INTRODUCTION SECTION
+    ========================================= */
+
+    .solar-intro {
+        padding: 75px 0;
+        background: white;
+    }
+
+    .solar-intro-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 45px;
+        align-items: center;
+    }
+
+    .solar-intro-image {
+        height: 390px;
+        overflow: hidden;
+        border-radius: 9px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, .10);
+    }
+
+    .solar-intro-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .solar-intro h2 {
+        color: var(--solar-navy);
+        font-size: clamp(27px, 3vw, 36px);
+        line-height: 1.25;
+        margin: 0 0 18px;
+    }
+
+    .solar-intro p {
+        color: #555;
+        line-height: 1.9;
+        font-size: 14px;
+        margin-bottom: 14px;
+    }
+
+
+    /* =========================================
+       SOLAR SERVICES SECTION
+    ========================================= */
+
+    .solar-services {
+        background: #f5f7fb;
+        padding: 75px 0;
+    }
+
+    .solar-heading {
+        text-align: center;
+        margin-bottom: 42px;
+    }
+
+    .solar-heading h2 {
+        color: var(--solar-navy);
+        font-size: clamp(26px, 3vw, 36px);
+        margin: 0 0 15px;
+    }
+
+    .solar-heading p {
+        color: #666;
+        line-height: 1.8;
+        max-width: 750px;
+        margin: auto;
+        font-size: 14px;
+    }
+
+    .solar-service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 23px;
+    }
+
+    .solar-service-card {
+        background: white;
+        border-radius: 9px;
+        overflow: hidden;
+        border: 1px solid #e7eaf0;
+        border-bottom: 3px solid var(--solar-gold);
+        transition: transform .25s, box-shadow .25s;
+    }
+
+    .solar-service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, .09);
+    }
+
+    .solar-service-card img {
+        width: 100%;
+        height: 205px;
+        object-fit: cover;
+    }
+
+    .solar-service-content {
+        padding: 23px 22px 25px;
+    }
+
+    .solar-service-content i {
+        font-size: 25px;
+        color: #c39829;
+        margin-bottom: 13px;
+    }
+
+    .solar-service-content h3 {
+        color: var(--solar-navy);
+        font-size: 18px;
+        line-height: 1.4;
+        margin: 0 0 11px;
+    }
+
+    .solar-service-content p {
+        color: #666;
+        font-size: 13px;
+        line-height: 1.8;
+        margin: 0;
+    }
+
+
+    /* =========================================
+       WHO WE SERVE
+    ========================================= */
+
+    .solar-audience {
+        padding: 75px 0;
+        background: white;
+    }
+
+    .solar-audience-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+
+    .solar-audience-card {
+        text-align: center;
+        padding: 30px 15px;
+        background: #f5f7fb;
+        border-radius: 8px;
+        border-bottom: 3px solid var(--solar-gold);
+        transition: .3s ease;
+    }
+
+    .solar-audience-card:hover {
+        background: #edf1f8;
+        transform: translateY(-4px);
+    }
+
+    .solar-audience-card i {
+        font-size: 30px;
+        color: var(--solar-navy);
+        margin-bottom: 15px;
+    }
+
+    .solar-audience-card h3 {
+        color: var(--solar-navy);
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+
+    /* =========================================
+       PROJECT GALLERY
+    ========================================= */
+
+    .solar-gallery-section {
+        padding: 75px 0;
+        background: #f5f7fb;
+    }
+
+    .solar-gallery-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr;
+        grid-template-rows: 235px 235px;
+        gap: 15px;
+    }
+
+    .solar-gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        background: #e5eaf0;
+    }
+
+    .solar-gallery-item:first-child {
+        grid-row: span 2;
+    }
+
+    .solar-gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform .35s ease;
+    }
+
+    .solar-gallery-item:hover img {
+        transform: scale(1.04);
+    }
+
+    .solar-gallery-caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 35px 15px 14px;
+        color: white;
+        font-size: 13px;
+        font-weight: 700;
+        background: linear-gradient(
+            transparent,
+            rgba(0, 0, 0, .82)
+        );
+    }
+
+
+    /* =========================================
+       PROJECT DELIVERY PROCESS
+    ========================================= */
+
+    .solar-process {
+        background: var(--solar-navy);
+        padding: 75px 0;
+        color: white;
+    }
+
+    .solar-process .solar-heading h2 {
+        color: white;
+    }
+
+    .solar-process .solar-heading p {
+        color: #d8dfed;
+    }
+
+    .solar-process-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+
+    .solar-process-item {
+        border: 1px solid rgba(255,255,255,.2);
+        padding: 25px;
+        border-radius: 8px;
+        transition: .3s ease;
+    }
+
+    .solar-process-item:hover {
+        border-color: var(--solar-gold);
+        background: rgba(255,255,255,.04);
+    }
+
+    .solar-process-number {
+        color: var(--solar-gold);
+        font-size: 30px;
+        font-weight: 800;
+        margin-bottom: 12px;
+    }
+
+    .solar-process-item h3 {
+        color: white;
+        font-size: 17px;
+        margin: 0 0 10px;
+    }
+
+    .solar-process-item p {
+        color: #d8dfed;
+        line-height: 1.8;
+        font-size: 13px;
+        margin: 0;
+    }
+
+
+    /* =========================================
+       FINAL CALL TO ACTION
+    ========================================= */
+
+    .solar-cta {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background: #f5f7fb;
+        align-items: stretch;
+    }
+
+    .solar-cta-image {
+        min-height: 370px;
+        overflow: hidden;
+    }
+
+    .solar-cta-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .solar-cta-content {
+        padding: 55px;
+        align-self: center;
+    }
+
+    .solar-cta h2 {
+        color: var(--solar-navy);
+        font-size: clamp(25px, 3vw, 34px);
+        line-height: 1.25;
+        margin: 0 0 16px;
+    }
+
+    .solar-cta p {
+        color: #555;
+        line-height: 1.9;
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+
+    /* =========================================
+       FOOTER
+    ========================================= */
+
+    .solar-footer {
+        background: #061432;
+        color: white;
+        text-align: center;
+        padding: 27px 15px;
+        font-size: 13px;
+    }
+
+    .solar-footer p {
+        margin: 6px 0;
+    }
+
+
+    /* =========================================
+       TABLET RESPONSIVENESS
+    ========================================= */
+
+    @media (max-width: 850px) {
+
+        .solar-hero-content {
+            grid-template-columns: 1fr;
+        }
+
+        .solar-hero-image {
+            height: 350px;
+        }
+
+        .solar-intro-content {
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .solar-service-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .solar-audience-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .solar-process-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .solar-gallery-grid {
+            grid-template-rows: 210px 210px;
+        }
+
+        .solar-cta-content {
+            padding: 30px;
+        }
+    }
+
+
+    /* =========================================
+       MOBILE RESPONSIVENESS
+    ========================================= */
+
+    @media (max-width: 600px) {
+
+        .solar-container {
+            width: 91%;
+        }
+
+        .solar-hero {
+            padding: 45px 0;
+        }
+
+        .solar-hero h1 {
+            font-size: 34px;
+        }
+
+        .solar-hero p {
+            font-size: 14px;
+        }
+
+        .solar-hero-image {
+            height: 260px;
+        }
+
+        .solar-image-caption {
+            left: 10px;
+            right: 10px;
+            bottom: 10px;
+            padding: 11px;
+        }
+
+        .solar-buttons {
+            flex-direction: column;
+        }
+
+        .solar-btn {
+            width: 100%;
+            text-align: center;
+        }
+
+        .solar-intro {
+            padding: 50px 0;
+        }
+
+        .solar-intro-content {
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+
+        .solar-intro-image {
+            height: 250px;
+        }
+
+        .solar-services,
+        .solar-audience,
+        .solar-gallery-section,
+        .solar-process {
+            padding: 50px 0;
+        }
+
+        .solar-service-grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .solar-service-card img {
+            height: 220px;
+        }
+
+        .solar-service-content {
+            padding: 21px;
+        }
+
+        .solar-audience-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .solar-audience-card {
+            padding: 23px 10px;
+        }
+
+        .solar-audience-card h3 {
+            font-size: 13px;
+        }
+
+        .solar-gallery-grid {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 230px 155px 155px;
+            gap: 10px;
+        }
+
+        .solar-gallery-item:first-child {
+            grid-column: span 2;
+            grid-row: auto;
+        }
+
+        .solar-gallery-caption {
+            font-size: 11px;
+            padding: 27px 9px 10px;
+        }
+
+        .solar-process-grid {
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .solar-process-item {
+            padding: 22px;
+        }
+
+        .solar-cta {
+            grid-template-columns: 1fr;
+        }
+
+        .solar-cta-image {
+            min-height: 240px;
+            height: 240px;
+        }
+
+        .solar-cta-content {
+            padding: 38px 20px;
+        }
+
+    }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     CGL WEBSITE HEADER
+========================================= -->
+
+<header class="top-header">
+
+    <div class="logo">
+
+        <img src="images/cgl_logo.png" alt="CGL Logo">
+
+        <div class="brand-statement">
+            <span>Quality Products.</span>
+            <span>Technical Expertise.</span>
+            <span>Reliable Solutions.</span>
+        </div>
+
+    </div>
+
+
+    <div class="company-info">
+
+        <div class="company-name">
+            CORNETICAL GLOBAL LIMITED
+        </div>
+
+        <div class="company-slogan">
+            IN YOUR INTEREST
+        </div>
+
+        <div class="company-tagline">
+            Project Consultancy &amp; Technical Solutions Provider
+        </div>
+
+    </div>
+
+
+    <div class="contact-info">
+
+        <div class="contact-top">
+
+            <div>
+                <strong>
+                    <i class="fa-solid fa-phone phone-icon"></i>
+                    Call Us:
+                </strong>
+                <span>08105304209</span>
+            </div>
+
+
+            <div>
+                <strong>
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    WhatsApp:
+                </strong>
+                <span>09051916077</span>
+            </div>
+
+
+            <div>
+                <strong>
+                    <i class="fa-solid fa-envelope email-icon"></i>
+                    Email Us:
+                </strong>
+                <span>corneticalgloballtd@gmail.com</span>
+            </div>
+
+        </div>
+
+
+        <div class="contact-addresses">
+
+            <div>
+                <strong>Head Office:</strong>
+                <span>
+                    Block 13, Shop 19, Electrical Section,
+                    Alaba International Market, Ojo, Lagos State, Nigeria.
+                </span>
+            </div>
+
+
+            <div>
+                <strong>Branch Office:</strong>
+                <span>
+                    Shop B51, Electronics Section,
+                    Alaba International Market, Ojo, Lagos State, Nigeria.
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================
+     WEBSITE NAVIGATION
+========================================= -->
+
+<nav class="navbar">
+
+    <a href="index.html">Home</a>
+
+    <a href="about.html">About Us</a>
+
+    <a href="products.html">Products</a>
+
+    <a href="solar.html" class="active">Solar Solutions</a>
+
+    <a href="laboratory.html">Science Laboratory Setup</a>
+
+    <a href="projects.html">Projects &amp; Gallery</a>
+
+    <a href="contact.html">Contact Us</a>
+
+</nav>
+
+
+
+<main class="solar-page">
+
+
+    <!-- =========================================
+         SECTION 1: HERO
+         IMAGE: solar_equipment_system.png
+    ========================================== -->
+
+    <section class="solar-hero">
+
+        <div class="solar-container solar-hero-content">
+
+            <div>
+
+                <div class="solar-label">
+                    CGL SOLAR ENERGY SOLUTIONS
+                </div>
+
+
+                <h1>
+                    Reliable Solar Energy
+                    <span>Solutions for Every Need</span>
+                </h1>
+
+
+                <p>
+                    We provide professional solar energy solutions
+                    through technical consultation, system design,
+                    equipment supply and installation.
+                </p>
+
+
+                <p>
+                    From residential properties to commercial
+                    facilities and institutions, we help clients
+                    achieve dependable and efficient power solutions.
+                </p>
+
+
+                <div class="solar-buttons">
+
+                    <a href="https://wa.me/2349051916077?text=Hello%20CGL%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20your%20solar%20solutions."
+                    class="solar-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Request a Consultation
+
+                    </a>
+
+
+                    <a href="#solar-services"
+                    class="solar-btn solar-btn-outline">
+
+                        Explore Our Services
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="solar-hero-image">
+
+                <img src="images/solar_equipment_system.png"
+                alt="Solar panels, hybrid inverter and lithium battery equipment">
+
+                <div class="solar-image-caption">
+
+                    <strong>Professional Solar Energy Systems</strong>
+
+                    <span>
+                        Technical expertise. Dependable power.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SECTION 2: INTRODUCTION
+         IMAGE: deye_complete_solar_setup.png
+    ========================================== -->
+
+    <section class="solar-intro">
+
+        <div class="solar-container solar-intro-content">
+
+
+            <div class="solar-intro-image">
+
+                <img src="images/deye_complete_solar_setup.png"
+                alt="Complete Deye solar installation with wall-mounted inverters, lithium batteries and protection equipment">
+
+            </div>
+
+
+            <div>
+
+                <div class="solar-section-label">
+                    WHAT WE DO
+                </div>
+
+
+                <h2>
+                    Powering Homes, Businesses and Institutions
+                </h2>
+
+
+                <p>
+                    At CORNETICAL GLOBAL LIMITED, we understand
+                    the importance of dependable electricity
+                    for everyday activities and business operations.
+                </p>
+
+
+                <p>
+                    Our solar solutions services focus on
+                    understanding each client's energy requirements
+                    and providing appropriately designed solar
+                    power systems.
+                </p>
+
+
+                <p>
+                    We approach every project with careful planning,
+                    technical consideration and a commitment to
+                    quality service delivery.
+                </p>
+
+
+                <p>
+                    From equipment selection and supply to
+                    installation, integration, testing and
+                    commissioning, our objective is to deliver
+                    a properly coordinated solar energy solution.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+<!-- =========================================
+     SECTION 3: HARMONISED SOLAR ENERGY SERVICES
+========================================== -->
+
+<section class="solar-services" id="solar-services">
+
+    <div class="solar-container">
+
+        <div class="solar-heading">
+
+            <div class="solar-section-label">
+                OUR CAPABILITIES
+            </div>
+
+            <h2>Our Solar Energy Services</h2>
+
+            <p>
+                Comprehensive solar energy solutions covering
+                consultation, system design, equipment supply,
+                installation, system upgrades and ongoing
+                technical support for residential, commercial
+                and institutional clients.
+            </p>
+
+        </div>
+
+
+        <div class="solar-service-grid">
+
+
+            <!-- SERVICE 1: CONSULTATION & SYSTEM DESIGN -->
+
+            <article class="solar-service-card">
+
+                <img
+                    src="images/solar_consultation_system_design.png"
+                    alt="CGL solar consultant discussing solar system design with a client">
+
+                <div class="solar-service-content">
+
+                    <i class="fa-solid fa-clipboard-list"></i>
+
+                    <h3>
+                        Solar Consultation, Assessment &amp; System Design
+                    </h3>
+
+                    <p>
+                        Assessment of energy requirements, electrical
+                        loads and installation sites, followed by
+                        system sizing, technical planning and
+                        recommendations for suitable solar energy
+                        solutions.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SERVICE 2: EQUIPMENT SUPPLY, INSTALLATION & INTEGRATION -->
+
+            <article class="solar-service-card">
+
+                <img
+                    src="images/solar_equipment_installation_integration.png"
+                    alt="CGL technicians working on inverter and battery installation">
+
+                <div class="solar-service-content">
+
+                    <i class="fa-solid fa-solar-panel"></i>
+
+                    <h3>
+                        Solar Equipment Supply, Installation &amp; Integration
+                    </h3>
+
+                    <p>
+                        Supply and installation of solar panels,
+                        hybrid inverters, battery storage systems
+                        and associated components, including
+                        electrical connections and integration
+                        with existing building infrastructure.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SERVICE 3: TESTING, COMMISSIONING & HANDOVER -->
+
+            <article class="solar-service-card">
+
+                <img
+                    src="images/solar_system_testing_commissioning.png"
+                    alt="CGL technicians testing solar panel electrical output">
+
+                <div class="solar-service-content">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <h3>
+                        System Testing, Commissioning &amp; Handover
+                    </h3>
+
+                    <p>
+                        Electrical testing, system configuration,
+                        operational checks and performance verification
+                        to confirm that installed solar equipment
+                        operates as intended before project handover.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SERVICE 4: SOLAR SYSTEM UPGRADES -->
+
+            <article class="solar-service-card">
+
+                <img
+                    src="images/solar_system_upgrades.png"
+                    alt="Solar panel installation illustrating expansion of an existing solar system">
+
+                <div class="solar-service-content">
+
+                    <i class="fa-solid fa-arrows-rotate"></i>
+
+                    <h3>
+                        Solar System Upgrades &amp; Capacity Expansion
+                    </h3>
+
+                    <p>
+                        Improvement and expansion of existing solar
+                        installations through increased inverter
+                        capacity, additional battery storage, solar
+                        panel expansion and system reconfiguration
+                        to meet changing energy requirements.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SERVICE 5: MAINTENANCE, REPAIRS & TECHNICAL SUPPORT -->
+
+            <article class="solar-service-card">
+
+                <img
+                    src="images/solar_maintenance_technical_support.png"
+                    alt="CGL technician inspecting and testing an existing solar inverter system">
+
+                <div class="solar-service-content">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                    <h3>
+                        Maintenance, Repairs &amp; Technical Support
+                    </h3>
+
+                    <p>
+                        Routine system inspections, preventive
+                        maintenance, fault diagnosis, troubleshooting,
+                        component replacement and technical assistance
+                        to help maintain dependable solar system
+                        performance.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- =========================================
+         SECTION 4: WHO WE SERVE
+    ========================================== -->
+
+    <section class="solar-audience">
+
+        <div class="solar-container">
+
+            <div class="solar-heading">
+
+                <div class="solar-section-label">
+                    OUR CLIENTS
+                </div>
+
+                <h2>Who We Serve</h2>
+
+                <p>
+                    Solar energy solutions for different
+                    environments and electricity requirements.
+                </p>
+
+            </div>
+
+
+            <div class="solar-audience-grid">
+
+
+                <div class="solar-audience-card">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <h3>Residential Properties</h3>
+
+                </div>
+
+
+                <div class="solar-audience-card">
+
+                    <i class="fa-solid fa-briefcase"></i>
+
+                    <h3>Offices &amp; Businesses</h3>
+
+                </div>
+
+
+                <div class="solar-audience-card">
+
+                    <i class="fa-solid fa-school"></i>
+
+                    <h3>Schools &amp; Institutions</h3>
+
+                </div>
+
+
+                <div class="solar-audience-card">
+
+                    <i class="fa-solid fa-industry"></i>
+
+                    <h3>Commercial Facilities</h3>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SECTION 5: SOLAR PROJECT GALLERY
+    ========================================== -->
+
+    <section class="solar-gallery-section">
+
+        <div class="solar-container">
+
+            <div class="solar-heading">
+
+                <div class="solar-section-label">
+                    SOLAR INSTALLATION &amp; TECHNICAL WORK
+                </div>
+
+                <h2>
+                    Solar Systems &amp; Installation Process
+                </h2>
+
+                <p>
+                    An overview of the equipment, installation
+                    activities and technical work involved in
+                    delivering a solar energy project.
+                </p>
+
+            </div>
+
+
+
+            <div class="solar-gallery-grid">
+
+
+                <figure class="solar-gallery-item">
+
+                    <img src="images/deye_complete_solar_setup.png"
+                    alt="Complete Deye inverter and lithium battery installation">
+
+                    <figcaption class="solar-gallery-caption">
+                        Complete Inverter &amp; Battery Installation
+                    </figcaption>
+
+                </figure>
+
+
+
+                <figure class="solar-gallery-item">
+
+                    <img src="images/solar_installation_team.png"
+                    alt="Solar installation technicians">
+
+                    <figcaption class="solar-gallery-caption">
+                        Solar Installation Work
+                    </figcaption>
+
+                </figure>
+
+
+
+                <figure class="solar-gallery-item">
+
+                    <img src="images/solar_rooftop_panels.png"
+                    alt="Solar panels installed on a rooftop">
+
+                    <figcaption class="solar-gallery-caption">
+                        Rooftop Solar Panels
+                    </figcaption>
+
+                </figure>
+
+
+
+                <figure class="solar-gallery-item">
+
+                    <img src="images/solar_technical_wiring.png"
+                    alt="Solar electrical connections and wiring">
+
+                    <figcaption class="solar-gallery-caption">
+                        Electrical Integration
+                    </figcaption>
+
+                </figure>
+
+
+
+                <figure class="solar-gallery-item">
+
+                    <img src="images/solar_system_commissioning.png"
+                    alt="Solar inverter inspection and commissioning">
+
+                    <figcaption class="solar-gallery-caption">
+                        System Inspection &amp; Commissioning
+                    </figcaption>
+
+                </figure>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SECTION 6: PROJECT DELIVERY PROCESS
+    ========================================== -->
+
+    <section class="solar-process">
+
+        <div class="solar-container">
+
+            <div class="solar-heading">
+
+                <div class="solar-section-label">
+                    OUR APPROACH
+                </div>
+
+                <h2>How We Deliver Solar Projects</h2>
+
+                <p>
+                    A structured approach to planning,
+                    installing and delivering solar energy systems.
+                </p>
+
+            </div>
+
+
+
+            <div class="solar-process-grid">
+
+
+                <div class="solar-process-item">
+
+                    <div class="solar-process-number">01</div>
+
+                    <h3>Consultation &amp; Assessment</h3>
+
+                    <p>
+                        We understand the client's requirements,
+                        assess the proposed installation site
+                        and evaluate the expected electrical loads.
+                    </p>
+
+                </div>
+
+
+
+                <div class="solar-process-item">
+
+                    <div class="solar-process-number">02</div>
+
+                    <h3>System Design &amp; Proposal</h3>
+
+                    <p>
+                        We develop an appropriate technical
+                        configuration and prepare a project
+                        proposal based on the assessment.
+                    </p>
+
+                </div>
+
+
+
+                <div class="solar-process-item">
+
+                    <div class="solar-process-number">03</div>
+
+                    <h3>Equipment Selection &amp; Supply</h3>
+
+                    <p>
+                        Suitable solar panels, inverters,
+                        batteries and associated components
+                        are selected and supplied.
+                    </p>
+
+                </div>
+
+
+
+                <div class="solar-process-item">
+
+                    <div class="solar-process-number">04</div>
+
+                    <h3>Installation &amp; Integration</h3>
+
+                    <p>
+                        Installation and integration of
+                        the system components in accordance
+                        with the approved project design.
+                    </p>
+
+                </div>
+
+
+
+                <div class="solar-process-item">
+
+                    <div class="solar-process-number">05</div>
+
+                    <h3>Testing &amp; Commissioning</h3>
+
+                    <p>
+                        The installed system is configured,
+                        tested and checked for proper operation
+                        before handover.
+                    </p>
+
+                </div>
+
+
+
+                <div class="solar-process-item">
+
+                    <div class="solar-process-number">06</div>
+
+                    <h3>Handover &amp; Support</h3>
+
+                    <p>
+                        The completed installation is handed
+                        over to the client, with relevant
+                        operating guidance and technical support.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SECTION 7: FINAL CALL TO ACTION
+    ========================================== -->
+
+    <section class="solar-cta">
+
+
+        <div class="solar-cta-image">
+
+            <img src="images/cgl_rooftop_solar_installation.png"
+            alt="CGL rooftop solar installation">
+
+        </div>
+
+
+        <div class="solar-cta-content">
+
+            <div class="solar-section-label">
+                LET'S DISCUSS YOUR PROJECT
+            </div>
+
+
+            <h2>
+                Looking for a Reliable Solar Energy Solution?
+            </h2>
+
+
+            <p>
+                Whether you need a solar system for your home,
+                business, office or institution, CORNETICAL
+                GLOBAL LIMITED is ready to discuss your
+                requirements and provide a suitable project proposal.
+            </p>
+
+
+            <p>
+                Contact our team to begin discussing
+                your solar energy project.
+            </p>
+
+
+            <a href="https://wa.me/2349051916077?text=Hello%20CORNETICAL%20GLOBAL%20LIMITED%2C%20I%20would%20like%20to%20discuss%20a%20solar%20energy%20project."
+            class="solar-btn"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Discuss Your Solar Project
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =========================================
+     CGL FOOTER
+========================================= -->
+
+<footer class="solar-footer">
+
+    <p>
+        <strong>CORNETICAL GLOBAL LIMITED</strong>
+    </p>
+
+    <p>IN YOUR INTEREST</p>
+
+    <p>
+        Project Consultancy &amp; Technical Solutions Provider
+    </p>
+
+    <p>
+        &copy; 2026 CORNETICAL GLOBAL LIMITED.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>
