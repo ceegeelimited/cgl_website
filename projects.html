@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="images/cgl_favicon_512.png">
+
+    <title>Projects &amp; Gallery | CORNETICAL GLOBAL LIMITED</title>
+
+    <meta name="description" content="Explore CORNETICAL GLOBAL LIMITED's project portfolio, including solar energy installations, science laboratory setups and technical solutions for homes, businesses and institutions.">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================
+           CGL PROJECTS AND GALLERY PAGE
+        ===================================== */
+
+        .projects-page {
+            --project-navy: #071b49;
+            --project-gold: #d5a52a;
+            --project-white: #ffffff;
+
+            width: 100%;
+            color: #333;
+            overflow: hidden;
+        }
+
+        .projects-page * {
+            box-sizing: border-box;
+        }
+
+        .projects-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .projects-label {
+            color: #b88a19;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .projects-heading {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 45px;
+        }
+
+        .projects-heading h2 {
+            color: var(--project-navy);
+            font-size: clamp(27px, 3vw, 38px);
+            margin: 0 0 15px;
+        }
+
+        .projects-heading p {
+            color: #606060;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+
+        /* =====================================
+           HERO
+        ===================================== */
+
+        .projects-hero {
+            background: var(--project-navy);
+            color: white;
+            padding: 70px 0;
+        }
+
+        .projects-hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 45px;
+        }
+
+        .projects-hero .projects-label {
+            color: var(--project-gold);
+        }
+
+        .projects-hero h1 {
+            color: white;
+            font-size: clamp(34px, 4vw, 52px);
+            line-height: 1.15;
+            margin: 0 0 22px;
+        }
+
+        .projects-hero h1 span {
+            color: var(--project-gold);
+        }
+
+        .projects-hero p {
+            color: #e0e6f1;
+            line-height: 1.9;
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .projects-hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .projects-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 14px 22px;
+            background: var(--project-gold);
+            color: var(--project-navy);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            border-radius: 5px;
+            transition: .3s;
+        }
+
+        .projects-btn:hover {
+            background: white;
+        }
+
+        .projects-btn-outline {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+        }
+
+        .projects-btn-outline:hover {
+            background: white;
+            color: var(--project-navy);
+        }
+
+        .projects-hero-image img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
+
+        .projects-intro {
+            padding: 75px 0;
+            background: white;
+        }
+
+        .projects-intro-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .projects-intro-image img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .projects-intro-text h2 {
+            color: var(--project-navy);
+            font-size: clamp(27px, 3vw, 36px);
+            line-height: 1.25;
+            margin: 0 0 20px;
+        }
+
+        .projects-intro-text p {
+            font-size: 15px;
+            line-height: 1.9;
+            color: #555;
+            margin-bottom: 16px;
+        }
+
+
+        /* =====================================
+           PROJECT CATEGORIES
+        ===================================== */
+
+        .projects-categories {
+            padding: 75px 0;
+            background: #f5f7fb;
+        }
+
+        .projects-category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .projects-category-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,.07);
+            transition: .3s;
+        }
+
+        .projects-category-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .projects-category-card img {
+            width: 100%;
+            height: 235px;
+            object-fit: cover;
+        }
+
+        .projects-category-content {
+            padding: 25px;
+        }
+
+        .projects-category-content h3 {
+            color: var(--project-navy);
+            font-size: 20px;
+            margin: 0 0 12px;
+        }
+
+        .projects-category-content p {
+            color: #606060;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+
+        /* =====================================
+           PROJECT GALLERY
+        ===================================== */
+
+        .projects-gallery {
+            padding: 75px 0;
+            background: white;
+        }
+
+        .projects-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .projects-gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 9px;
+            background: #e9edf4;
+        }
+
+        .projects-gallery-item img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            display: block;
+            transition: transform .4s;
+        }
+
+        .projects-gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .projects-gallery-caption {
+            background: var(--project-navy);
+            color: white;
+            padding: 17px 18px;
+        }
+
+        .projects-gallery-caption h3 {
+            font-size: 17px;
+            margin: 0 0 6px;
+        }
+
+        .projects-gallery-caption p {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #dce3f1;
+            margin: 0;
+        }
+
+
+        /* =====================================
+           PROJECT DELIVERY APPROACH
+        ===================================== */
+
+        .projects-approach {
+            padding: 75px 0;
+            background: #f5f7fb;
+        }
+
+        .projects-approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .projects-approach-card {
+            background: white;
+            padding: 28px 24px;
+            border-radius: 9px;
+            border-bottom: 3px solid var(--project-gold);
+        }
+
+        .projects-approach-card i {
+            font-size: 30px;
+            color: #b88a19;
+            margin-bottom: 17px;
+        }
+
+        .projects-approach-card h3 {
+            color: var(--project-navy);
+            font-size: 18px;
+            margin: 0 0 12px;
+        }
+
+        .projects-approach-card p {
+            color: #606060;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+
+        /* =====================================
+           WHY WORK WITH CGL
+        ===================================== */
+
+        .projects-values {
+            padding: 75px 0;
+            background: white;
+        }
+
+        .projects-values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .projects-value-card {
+            text-align: center;
+            padding: 25px 18px;
+            border: 1px solid #e6e9ef;
+            border-radius: 9px;
+        }
+
+        .projects-value-card i {
+            color: #b88a19;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .projects-value-card h3 {
+            color: var(--project-navy);
+            font-size: 17px;
+            margin: 0 0 10px;
+        }
+
+        .projects-value-card p {
+            color: #666;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+
+        /* =====================================
+           FINAL CALL TO ACTION
+        ===================================== */
+
+        .projects-cta {
+            padding: 70px 20px;
+            text-align: center;
+            background: linear-gradient(
+                120deg,
+                #071b49,
+                #102f69
+            );
+            color: white;
+        }
+
+        .projects-cta h2 {
+            color: white;
+            font-size: clamp(27px, 3vw, 38px);
+            margin: 0 0 18px;
+        }
+
+        .projects-cta p {
+            max-width: 750px;
+            margin: 0 auto 25px;
+            color: #e0e6f1;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .projects-footer {
+            background: #061432;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 13px;
+        }
+
+        .projects-footer p {
+            margin: 5px 0;
+        }
+
+
+        /* =====================================
+           RESPONSIVE DESIGN
+        ===================================== */
+
+        @media (max-width: 900px) {
+
+            .projects-category-grid,
+            .projects-gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-values-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-approach-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .projects-container {
+                width: 91%;
+            }
+
+            .projects-hero {
+                padding: 48px 0;
+            }
+
+            .projects-hero-content,
+            .projects-intro-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .projects-hero h1 {
+                font-size: 34px;
+            }
+
+            .projects-hero p {
+                font-size: 14px;
+            }
+
+            .projects-hero-image img,
+            .projects-intro-image img {
+                height: 260px;
+            }
+
+            .projects-hero-buttons {
+                flex-direction: column;
+            }
+
+            .projects-btn {
+                width: 100%;
+            }
+
+            .projects-intro,
+            .projects-categories,
+            .projects-gallery,
+            .projects-approach,
+            .projects-values {
+                padding: 50px 0;
+            }
+
+            .projects-category-grid,
+            .projects-gallery-grid,
+            .projects-approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-values-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .projects-category-card img {
+                height: 230px;
+            }
+
+            .projects-gallery-item img {
+                height: 250px;
+            }
+
+            .projects-heading {
+                margin-bottom: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- =====================================
+         WEBSITE NAVIGATION
+    ===================================== -->
+
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="solar.html">Solar Solutions</a>
+        <a href="laboratory.html">Science Laboratory Setup</a>
+        <a href="projects.html" class="active">Projects &amp; Gallery</a>
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+
+
+    <main class="projects-page">
+
+
+        <!-- =====================================
+             SECTION 1: HERO
+             IMAGE: projects_hero.png
+        ===================================== -->
+
+        <section class="projects-hero">
+
+            <div class="projects-container projects-hero-content">
+
+                <div>
+
+                    <div class="projects-label">
+                        CGL PROJECTS &amp; PORTFOLIO
+                    </div>
+
+                    <h1>
+                        Turning Project
+                        <span>Requirements into Reliable Solutions</span>
+                    </h1>
+
+                    <p>
+                        At CORNETICAL GLOBAL LIMITED, we approach
+                        every project with careful planning,
+                        technical understanding and a commitment
+                        to dependable delivery.
+                    </p>
+
+                    <p>
+                        Explore our project areas and discover how
+                        we support homes, businesses, schools and
+                        institutions with practical products,
+                        technical solutions and project consultancy.
+                    </p>
+
+                    <div class="projects-hero-buttons">
+
+                        <a href="#project-gallery" class="projects-btn">
+                            <i class="fa-solid fa-images"></i>
+                            Explore Project Gallery
+                        </a>
+
+                        <a href="https://wa.me/2349051916077?text=Hello%20CORNETICAL%20GLOBAL%20LIMITED%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                        class="projects-btn projects-btn-outline"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Discuss a Project
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="projects-hero-image">
+
+                    <img src="images/projects_hero.png"
+                    alt="CORNETICAL GLOBAL LIMITED project portfolio">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 2: INTRODUCTION
+             IMAGE: projects_introduction.png
+        ===================================== -->
+
+        <section class="projects-intro">
+
+            <div class="projects-container projects-intro-content">
+
+                <div class="projects-intro-image">
+
+                    <img src="images/projects_introduction.png"
+                    alt="Technical project planning and delivery">
+
+                </div>
+
+
+                <div class="projects-intro-text">
+
+                    <div class="projects-label">
+                        OUR PROJECT EXPERIENCE
+                    </div>
+
+                    <h2>
+                        Practical Solutions. Professional Project Delivery.
+                    </h2>
+
+                    <p>
+                        We understand that every project begins
+                        with a specific need. Whether an institution
+                        requires a modern science laboratory, a
+                        property needs a suitable solar power
+                        system, or a client requires technical
+                        installation and product supply, the
+                        requirements must be properly understood.
+                    </p>
+
+                    <p>
+                        Our approach is to assess the project,
+                        understand the client's expectations,
+                        recommend a suitable solution and coordinate
+                        the necessary supply and implementation.
+                    </p>
+
+                    <p>
+                        We believe that successful project delivery
+                        should be guided by quality, reliability,
+                        practical planning and attention to detail.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 3: PROJECT CATEGORIES
+        ===================================== -->
+
+        <section class="projects-categories">
+
+            <div class="projects-container">
+
+                <div class="projects-heading">
+
+                    <div class="projects-label">
+                        OUR AREAS OF WORK
+                    </div>
+
+                    <h2>
+                        Project Areas We Undertake
+                    </h2>
+
+                    <p>
+                        Our project capabilities cover different
+                        technical and institutional needs. Each
+                        project is approached according to its
+                        requirements, scope and intended outcome.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-category-grid">
+
+
+                    <div class="projects-category-card">
+
+                        <img src="images/solar_project_category.png"
+                        alt="Solar energy system project">
+
+                        <div class="projects-category-content">
+
+                            <h3>Solar Energy Projects</h3>
+
+                            <p>
+                                Solar power consultation, system
+                                design, equipment supply,
+                                installation and related technical
+                                services for residential,
+                                commercial and institutional needs.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-category-card">
+
+                        <img src="images/laboratory_project_category.png"
+                        alt="Modern school science laboratory">
+
+                        <div class="projects-category-content">
+
+                            <h3>Science Laboratory Setup</h3>
+
+                            <p>
+                                Planning and setup of Biology,
+                                Chemistry, Physics, Robotics and
+                                STEM learning environments for
+                                schools and educational institutions.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-category-card">
+
+                        <img src="images/technical_project_category.png"
+                        alt="Professional technical installation">
+
+                        <div class="projects-category-content">
+
+                            <h3>Technical Installations</h3>
+
+                            <p>
+                                Technical installation and
+                                integrated solutions designed
+                                around the operational requirements
+                                of clients and facilities.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 4: PROJECT GALLERY
+        ===================================== -->
+
+        <section class="projects-gallery" id="project-gallery">
+
+            <div class="projects-container">
+
+                <div class="projects-heading">
+
+                    <div class="projects-label">
+                        SELECTED PROJECT WORK
+                    </div>
+
+                    <h2>
+                        Our Project Gallery
+                    </h2>
+
+                    <p>
+                        A visual collection of project work,
+                        installations and technical environments
+                        associated with our areas of service.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-gallery-grid">
+
+
+                    <div class="projects-gallery-item">
+
+                        <img src="images/solar_project_01.png"
+                        alt="Solar energy project photograph">
+
+                        <div class="projects-gallery-caption">
+                            <h3>Solar Energy Installation</h3>
+                            <p>Solar power systems and technical installation.</p>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-gallery-item">
+
+                        <img src="images/laboratory_project_01.png"
+                        alt="Science laboratory project photograph">
+
+                        <div class="projects-gallery-caption">
+                            <h3>Science Laboratory Setup</h3>
+                            <p>Modern educational laboratory environments.</p>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-gallery-item">
+
+                        <img src="images/robotics_project_01.png"
+                        alt="Robotics and STEM learning environment">
+
+                        <div class="projects-gallery-caption">
+                            <h3>Robotics &amp; STEM</h3>
+                            <p>Practical technology and innovation learning spaces.</p>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-gallery-item">
+
+                        <img src="images/solar_project_02.png"
+                        alt="Solar equipment installation">
+
+                        <div class="projects-gallery-caption">
+                            <h3>Solar Equipment &amp; Systems</h3>
+                            <p>Equipment integration and system solutions.</p>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-gallery-item">
+
+                        <img src="images/laboratory_project_02.png"
+                        alt="School laboratory equipment and workstations">
+
+                        <div class="projects-gallery-caption">
+                            <h3>Laboratory Infrastructure</h3>
+                            <p>Workstations, fittings and learning facilities.</p>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="projects-gallery-item">
+
+                        <img src="images/technical_project_01.png"
+                        alt="Technical project installation">
+
+                        <div class="projects-gallery-caption">
+                            <h3>Technical Project Delivery</h3>
+                            <p>Practical technical solutions for client requirements.</p>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 5: PROJECT DELIVERY
+        ===================================== -->
+
+        <section class="projects-approach">
+
+            <div class="projects-container">
+
+                <div class="projects-heading">
+
+                    <div class="projects-label">
+                        HOW WE WORK
+                    </div>
+
+                    <h2>
+                        Our Project Delivery Approach
+                    </h2>
+
+                    <p>
+                        We follow a structured approach to ensure
+                        that project requirements are understood
+                        and that the recommended solution is
+                        appropriate for the client's needs.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-approach-grid">
+
+
+                    <div class="projects-approach-card">
+
+                        <i class="fa-solid fa-comments"></i>
+
+                        <h3>1. Consultation</h3>
+
+                        <p>
+                            We discuss the client's needs,
+                            expectations, project objectives
+                            and available requirements.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-approach-card">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                        <h3>2. Assessment &amp; Planning</h3>
+
+                        <p>
+                            We examine the project scope and
+                            identify the practical requirements
+                            for implementation.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-approach-card">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                        <h3>3. Proposal &amp; Recommendation</h3>
+
+                        <p>
+                            We develop suitable recommendations
+                            and project proposals based on the
+                            agreed requirements.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-approach-card">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <h3>4. Supply &amp; Implementation</h3>
+
+                        <p>
+                            We coordinate the required products,
+                            equipment, materials and project
+                            implementation activities.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-approach-card">
+
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        <h3>5. Installation &amp; Inspection</h3>
+
+                        <p>
+                            Where applicable, installation,
+                            inspection and necessary testing
+                            are carried out.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-approach-card">
+
+                        <i class="fa-solid fa-handshake"></i>
+
+                        <h3>6. Completion &amp; Handover</h3>
+
+                        <p>
+                            We work towards completing the
+                            agreed scope and handing over
+                            the delivered project.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 6: CGL VALUES
+        ===================================== -->
+
+        <section class="projects-values">
+
+            <div class="projects-container">
+
+                <div class="projects-heading">
+
+                    <div class="projects-label">
+                        THE CGL COMMITMENT
+                    </div>
+
+                    <h2>
+                        What Guides Our Project Delivery
+                    </h2>
+
+                    <p>
+                        Our commitment is to provide practical
+                        solutions that respond to real needs,
+                        with professional conduct throughout
+                        the project process.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-values-grid">
+
+
+                    <div class="projects-value-card">
+
+                        <i class="fa-solid fa-award"></i>
+
+                        <h3>Quality</h3>
+
+                        <p>
+                            We place importance on suitable
+                            products, proper workmanship
+                            and dependable delivery.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-value-card">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <h3>Integrity</h3>
+
+                        <p>
+                            We value honesty, transparency
+                            and responsible business conduct.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-value-card">
+
+                        <i class="fa-solid fa-lightbulb"></i>
+
+                        <h3>Practical Solutions</h3>
+
+                        <p>
+                            We focus on solutions that address
+                            actual needs and project objectives.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="projects-value-card">
+
+                        <i class="fa-solid fa-people-group"></i>
+
+                        <h3>Client Commitment</h3>
+
+                        <p>
+                            We listen to clients and work
+                            towards meeting agreed project
+                            expectations.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 7: FINAL CALL TO ACTION
+        ===================================== -->
+
+        <section class="projects-cta">
+
+            <div class="projects-container">
+
+                <h2>
+                    Planning a New Project or Improving an Existing One?
+                </h2>
+
+                <p>
+                    Whether you require a solar energy system,
+                    a modern science laboratory, technical
+                    installation or product supply, CORNETICAL
+                    GLOBAL LIMITED is ready to discuss your
+                    requirements and explore a practical
+                    solution for your project.
+                </p>
+
+                <a href="https://wa.me/2349051916077?text=Hello%20CORNETICAL%20GLOBAL%20LIMITED%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                class="projects-btn"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Discuss Your Project on WhatsApp
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         CGL FOOTER
+    ===================================== -->
+
+    <footer class="projects-footer">
+
+        <p>
+            <strong>CORNETICAL GLOBAL LIMITED</strong>
+        </p>
+
+        <p>IN YOUR INTEREST</p>
+
+        <p>
+            Project Consultancy &amp; Technical Solutions Provider
+        </p>
+
+        <p>
+            &copy; 2026 CORNETICAL GLOBAL LIMITED.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
