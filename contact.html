@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="images/cgl_favicon_512.png">
+
+    <title>Contact Us | CORNETICAL GLOBAL LIMITED</title>
+
+    <meta name="description" content="Contact CORNETICAL GLOBAL LIMITED for product enquiries, bulk purchases, reseller arrangements, solar solutions, science laboratory setup, electrical installations and project consultancy.">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================
+           CGL CONTACT PAGE
+        ===================================== */
+
+        .contact-page {
+            --contact-navy: #071b49;
+            --contact-gold: #d5a52a;
+
+            width: 100%;
+            color: #333;
+            overflow: hidden;
+        }
+
+        .contact-page * {
+            box-sizing: border-box;
+        }
+
+        .contact-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .contact-label {
+            color: #b88a19;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .contact-heading {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .contact-heading h2 {
+            color: var(--contact-navy);
+            font-size: clamp(27px, 3vw, 37px);
+            margin: 0 0 15px;
+        }
+
+        .contact-heading p {
+            color: #606060;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================
+           HERO
+        ===================================== */
+
+        .contact-hero {
+            background: var(--contact-navy);
+            color: white;
+            padding: 75px 0;
+            text-align: center;
+        }
+
+        .contact-hero .contact-label {
+            color: var(--contact-gold);
+        }
+
+        .contact-hero h1 {
+            color: white;
+            font-size: clamp(34px, 4vw, 50px);
+            line-height: 1.2;
+            margin: 0 0 20px;
+        }
+
+        .contact-hero p {
+            max-width: 800px;
+            margin: auto;
+            color: #e0e6f1;
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .contact-hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 23px;
+            background: var(--contact-gold);
+            color: var(--contact-navy);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            border-radius: 5px;
+            transition: .3s;
+        }
+
+        .contact-btn:hover {
+            background: white;
+        }
+
+        .contact-btn-outline {
+            background: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+
+        .contact-btn-outline:hover {
+            background: white;
+            color: var(--contact-navy);
+        }
+
+
+        /* =====================================
+           CONTACT DETAILS
+        ===================================== */
+
+        .contact-details {
+            padding: 75px 0;
+            background: white;
+        }
+
+        .contact-details-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .contact-detail-card {
+            background: #f5f7fb;
+            border-radius: 9px;
+            padding: 28px 23px;
+            border-bottom: 3px solid var(--contact-gold);
+        }
+
+        .contact-detail-card i {
+            font-size: 27px;
+            color: #b88a19;
+            margin-bottom: 17px;
+        }
+
+        .contact-detail-card h3 {
+            color: var(--contact-navy);
+            font-size: 18px;
+            margin: 0 0 10px;
+        }
+
+        .contact-detail-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-detail-card a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .contact-detail-card a:hover {
+            color: #b88a19;
+        }
+
+
+        /* =====================================
+           BULK PURCHASE AND RESELLERS
+        ===================================== */
+
+        .contact-bulk {
+            padding: 70px 0;
+            background: #f5f7fb;
+        }
+
+        .contact-bulk-content {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center;
+            gap: 45px;
+        }
+
+        .contact-bulk-text h2 {
+            color: var(--contact-navy);
+            font-size: clamp(27px, 3vw, 36px);
+            line-height: 1.3;
+            margin: 0 0 20px;
+        }
+
+        .contact-bulk-text p {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 15px;
+        }
+
+        .contact-bulk-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .contact-bulk-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+            color: #444;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .contact-bulk-list i {
+            color: #b88a19;
+            margin-top: 4px;
+        }
+
+        .contact-bulk-box {
+            background: var(--contact-navy);
+            color: white;
+            border-radius: 10px;
+            padding: 35px 30px;
+        }
+
+        .contact-bulk-box i {
+            font-size: 36px;
+            color: var(--contact-gold);
+            margin-bottom: 20px;
+        }
+
+        .contact-bulk-box h3 {
+            color: white;
+            font-size: 23px;
+            margin: 0 0 15px;
+        }
+
+        .contact-bulk-box p {
+            color: #e0e6f1;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+
+        /* =====================================
+           SERVICES
+        ===================================== */
+
+        .contact-services {
+            padding: 75px 0;
+            background: white;
+        }
+
+        .contact-services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .contact-service-card {
+            padding: 27px 23px;
+            border: 1px solid #e5e8ef;
+            border-radius: 9px;
+            transition: .3s;
+        }
+
+        .contact-service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--contact-gold);
+        }
+
+        .contact-service-card i {
+            color: #b88a19;
+            font-size: 28px;
+            margin-bottom: 17px;
+        }
+
+        .contact-service-card h3 {
+            color: var(--contact-navy);
+            font-size: 18px;
+            margin: 0 0 12px;
+        }
+
+        .contact-service-card p {
+            color: #606060;
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+
+        /* =====================================
+           ENQUIRY FORM
+        ===================================== */
+
+        .contact-enquiry {
+            padding: 75px 0;
+            background: #f5f7fb;
+        }
+
+        .contact-form-wrapper {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 25px rgba(0,0,0,.06);
+        }
+
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .contact-form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .contact-form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .contact-form-group label {
+            color: var(--contact-navy);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .contact-form-group input,
+        .contact-form-group select,
+        .contact-form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #d9dee8;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            background: white;
+            color: #333;
+        }
+
+        .contact-form-group input:focus,
+        .contact-form-group select:focus,
+        .contact-form-group textarea:focus {
+            border-color: var(--contact-gold);
+        }
+
+        .contact-form-group textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .contact-form-note {
+            grid-column: 1 / -1;
+            color: #666;
+            font-size: 12px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+
+        /* =====================================
+           OFFICE LOCATIONS
+        ===================================== */
+
+        .contact-offices {
+            padding: 75px 0;
+            background: white;
+        }
+
+        .contact-offices-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .contact-office-card {
+            background: #f5f7fb;
+            padding: 30px;
+            border-radius: 9px;
+            border-left: 4px solid var(--contact-gold);
+        }
+
+        .contact-office-card h3 {
+            color: var(--contact-navy);
+            font-size: 20px;
+            margin: 0 0 15px;
+        }
+
+        .contact-office-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.9;
+            margin: 0 0 18px;
+        }
+
+        .contact-office-card a {
+            color: var(--contact-navy);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .contact-office-card a:hover {
+            color: #b88a19;
+        }
+
+
+        /* =====================================
+           MAP
+        ===================================== */
+
+        .contact-map {
+            width: 100%;
+            height: 350px;
+            border: 0;
+            display: block;
+            border-radius: 9px;
+            margin-top: 30px;
+        }
+
+
+        /* =====================================
+           FINAL CALL TO ACTION
+        ===================================== */
+
+        .contact-cta {
+            background: linear-gradient(
+                120deg,
+                #071b49,
+                #102f69
+            );
+            padding: 70px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .contact-cta h2 {
+            color: white;
+            font-size: clamp(27px, 3vw, 38px);
+            margin: 0 0 18px;
+        }
+
+        .contact-cta p {
+            max-width: 750px;
+            margin: 0 auto 25px;
+            color: #e0e6f1;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .contact-footer {
+            background: #061432;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 13px;
+        }
+
+        .contact-footer p {
+            margin: 5px 0;
+        }
+
+
+        /* =====================================
+           RESPONSIVE DESIGN
+        ===================================== */
+
+        @media (max-width: 900px) {
+
+            .contact-details-grid,
+            .contact-services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-bulk-content {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            .contact-container {
+                width: 91%;
+            }
+
+            .contact-hero {
+                padding: 50px 0;
+            }
+
+            .contact-hero h1 {
+                font-size: 34px;
+            }
+
+            .contact-hero p {
+                font-size: 14px;
+            }
+
+            .contact-hero-buttons {
+                flex-direction: column;
+            }
+
+            .contact-btn {
+                width: 100%;
+            }
+
+            .contact-details,
+            .contact-bulk,
+            .contact-services,
+            .contact-enquiry,
+            .contact-offices {
+                padding: 50px 0;
+            }
+
+            .contact-details-grid,
+            .contact-services-grid,
+            .contact-offices-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form-wrapper {
+                padding: 25px 18px;
+            }
+
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form-group.full-width,
+            .contact-form-note {
+                grid-column: auto;
+            }
+
+            .contact-map {
+                height: 280px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         WEBSITE NAVIGATION
+    ===================================== -->
+
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+        <a href="solar.html">Solar Solutions</a>
+        <a href="laboratory.html">Science Laboratory Setup</a>
+        <a href="projects.html">Projects &amp; Gallery</a>
+        <a href="contact.html" class="active">Contact Us</a>
+
+    </nav>
+
+
+
+    <main class="contact-page">
+
+
+        <!-- =====================================
+             SECTION 1: HERO
+        ===================================== -->
+
+        <section class="contact-hero">
+
+            <div class="contact-container">
+
+                <div class="contact-label">
+                    GET IN TOUCH WITH CGL
+                </div>
+
+                <h1>
+                    Let's Discuss Your Next Project
+                </h1>
+
+                <p>
+                    Whether you need quality products,
+                    professional technical services, a solar
+                    energy solution, a modern school science
+                    laboratory or project consultancy,
+                    CORNETICAL GLOBAL LIMITED is ready to assist.
+                    Reach out to our team and let us understand
+                    your requirements.
+                </p>
+
+                <div class="contact-hero-buttons">
+
+                    <a href="https://wa.me/2349051916077"
+                    class="contact-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Chat With Us
+
+                    </a>
+
+                    <a href="tel:08105304209"
+                    class="contact-btn contact-btn-outline">
+
+                        <i class="fa-solid fa-phone"></i>
+                        Call Our Team
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 2: CONTACT DETAILS
+        ===================================== -->
+
+        <section class="contact-details">
+
+            <div class="contact-container">
+
+                <div class="contact-heading">
+
+                    <div class="contact-label">
+                        WE ARE AVAILABLE TO ASSIST
+                    </div>
+
+                    <h2>Reach Our Team</h2>
+
+                    <p>
+                        Contact us through any of the channels
+                        below for product enquiries, project
+                        discussions, technical assistance
+                        and general business enquiries.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-details-grid">
+
+
+                    <div class="contact-detail-card">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <h3>Call Us</h3>
+
+                        <p>
+                            <a href="tel:08105304209">
+                                08105304209
+                            </a>
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-detail-card">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        <h3>WhatsApp</h3>
+
+                        <p>
+                            <a href="https://wa.me/2349051916077"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                09051916077
+                            </a>
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-detail-card">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <h3>Email Address</h3>
+
+                        <p>
+                            <a href="mailto:corneticalgloballtd@gmail.com">
+                                corneticalgloballtd@gmail.com
+                            </a>
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 3: BULK PURCHASE AND RESELLERS
+        ===================================== -->
+
+        <section class="contact-bulk">
+
+            <div class="contact-container contact-bulk-content">
+
+
+                <div class="contact-bulk-text">
+
+                    <div class="contact-label">
+                        BUSINESS &amp; BULK PURCHASE ENQUIRIES
+                    </div>
+
+                    <h2>
+                        Buying in Bulk? Looking for a Reliable Supplier?
+                    </h2>
+
+                    <p>
+                        Whether you are a retailer, reseller,
+                        contractor, business owner or purchasing
+                        for an institution, we welcome enquiries
+                        for bulk purchases and business supply.
+                    </p>
+
+                    <p>
+                        If you intend to purchase multiple items
+                        or require products in larger quantities,
+                        contact us to discuss your requirements,
+                        available pricing and possible quantity
+                        discounts.
+                    </p>
+
+                    <ul class="contact-bulk-list">
+
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>
+                                Bulk purchases and multiple-item orders.
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>
+                                Reseller and wholesale supply enquiries.
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>
+                                Negotiation of prices based on order
+                                quantity and product availability.
+                            </span>
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>
+                                Product sourcing and supply for
+                                businesses and institutions.
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <div class="contact-bulk-box">
+
+                    <i class="fa-solid fa-handshake"></i>
+
+                    <h3>
+                        Let's Discuss Your Supply Requirements
+                    </h3>
+
+                    <p>
+                        Tell us the products you need and the
+                        quantities involved. Our team will discuss
+                        the available options and suitable
+                        commercial arrangements with you.
+                    </p>
+
+                    <a href="https://wa.me/2349051916077?text=Hello%20CGL%2C%20I%20would%20like%20to%20make%20a%20bulk%20purchase%20or%20discuss%20reseller%20supply."
+                    class="contact-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Discuss Bulk Purchase
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 4: OUR SERVICES
+        ===================================== -->
+
+        <section class="contact-services">
+
+            <div class="contact-container">
+
+                <div class="contact-heading">
+
+                    <div class="contact-label">
+                        HOW CAN WE ASSIST YOU?
+                    </div>
+
+                    <h2>Talk to Us About Your Requirements</h2>
+
+                    <p>
+                        From product supply to technical
+                        implementation, we welcome enquiries
+                        across our areas of business.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-services-grid">
+
+
+                    <div class="contact-service-card">
+
+                        <i class="fa-solid fa-box-open"></i>
+
+                        <h3>Product Enquiries &amp; Supply</h3>
+
+                        <p>
+                            Enquiries about chandeliers, lighting
+                            products, electronics, electrical
+                            appliances, solar equipment and
+                            general merchandise.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-service-card">
+
+                        <i class="fa-solid fa-solar-panel"></i>
+
+                        <h3>Solar Energy Solutions</h3>
+
+                        <p>
+                            Solar consultation, system design,
+                            equipment supply, installation,
+                            integration and technical support.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-service-card">
+
+                        <i class="fa-solid fa-flask"></i>
+
+                        <h3>Science Laboratory Setup</h3>
+
+                        <p>
+                            Biology, Chemistry, Physics,
+                            Robotics and STEM laboratory
+                            planning and setup for schools
+                            and educational institutions.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-service-card">
+
+                        <i class="fa-solid fa-robot"></i>
+
+                        <h3>Robotics &amp; STEM Solutions</h3>
+
+                        <p>
+                            Practical robotics, coding,
+                            electronics and innovation
+                            learning environments.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-service-card">
+
+                        <i class="fa-solid fa-plug"></i>
+
+                        <h3>Professional Technical Services</h3>
+
+                        <p>
+                            Professional electrical installation,
+                            lighting installation, equipment
+                            integration and related technical
+                            installation services.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="contact-service-card">
+
+                        <i class="fa-solid fa-briefcase"></i>
+
+                        <h3>Project Consultancy</h3>
+
+                        <p>
+                            Project assessment, technical
+                            recommendations, proposals,
+                            product sourcing and project
+                            implementation coordination.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 5: ENQUIRY FORM
+        ===================================== -->
+
+        <section class="contact-enquiry" id="contact-form">
+
+            <div class="contact-container">
+
+                <div class="contact-heading">
+
+                    <div class="contact-label">
+                        SEND US A MESSAGE
+                    </div>
+
+                    <h2>How Can We Help You?</h2>
+
+                    <p>
+                        Complete the enquiry form below and
+                        submit your message directly to our
+                        WhatsApp team.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-form-wrapper">
+
+                    <form class="contact-form"
+                    id="cglContactForm">
+
+
+                        <div class="contact-form-group">
+
+                            <label for="contactName">
+                                Full Name *
+                            </label>
+
+                            <input type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required>
+
+                        </div>
+
+
+
+                        <div class="contact-form-group">
+
+                            <label for="contactPhone">
+                                Phone Number *
+                            </label>
+
+                            <input type="tel"
+                            id="contactPhone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required>
+
+                        </div>
+
+
+
+                        <div class="contact-form-group">
+
+                            <label for="contactEmail">
+                                Email Address
+                            </label>
+
+                            <input type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Enter your email address">
+
+                        </div>
+
+
+
+                        <div class="contact-form-group">
+
+                            <label for="contactSubject">
+                                Subject / Area of Enquiry *
+                            </label>
+
+                            <select id="contactSubject"
+                            name="subject"
+                            required>
+
+                                <option value="">
+                                    Select an enquiry category
+                                </option>
+
+                                <option>Product Enquiry</option>
+
+                                <option>Bulk Purchase / Wholesale</option>
+
+                                <option>Reseller Arrangement</option>
+
+                                <option>Solar Energy Solutions</option>
+
+                                <option>Science Laboratory Setup</option>
+
+                                <option>Robotics &amp; STEM Solutions</option>
+
+                                <option>Professional Technical Installation</option>
+
+                                <option>Project Consultancy</option>
+
+                                <option>General Enquiry</option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <div class="contact-form-group full-width">
+
+                            <label for="contactMessage">
+                                Your Message *
+                            </label>
+
+                            <textarea id="contactMessage"
+                            name="message"
+                            placeholder="Please describe your requirements..."
+                            required></textarea>
+
+                        </div>
+
+
+
+                        <p class="contact-form-note">
+                            Your enquiry will open in WhatsApp
+                            with the information you have provided.
+                            You will need to press Send in WhatsApp
+                            to deliver the message to CGL.
+                        </p>
+
+
+
+                        <div class="contact-form-group full-width">
+
+                            <button type="submit"
+                            class="contact-btn">
+
+                                <i class="fa-brands fa-whatsapp"></i>
+                                Submit Enquiry
+
+                            </button>
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 6: OFFICE LOCATIONS
+        ===================================== -->
+
+        <section class="contact-offices">
+
+            <div class="contact-container">
+
+                <div class="contact-heading">
+
+                    <div class="contact-label">
+                        VISIT OUR OFFICES
+                    </div>
+
+                    <h2>Our Office Locations</h2>
+
+                    <p>
+                        You are welcome to visit our offices
+                        at Alaba International Market, Ojo,
+                        Lagos State.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-offices-grid">
+
+
+                    <div class="contact-office-card">
+
+                        <h3>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Head Office
+                        </h3>
+
+                        <p>
+                            Block 13, Shop 19,<br>
+                            Electrical Section,<br>
+                            Alaba International Market,<br>
+                            Ojo, Lagos State, Nigeria.
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Block+13+Shop+19+Electrical+Section+Alaba+International+Market+Ojo+Lagos+Nigeria"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            View Head Office Location
+
+                        </a>
+
+                    </div>
+
+
+
+                    <div class="contact-office-card">
+
+                        <h3>
+                            <i class="fa-solid fa-store"></i>
+                            Branch Office
+                        </h3>
+
+                        <p>
+                            Shop B51,<br>
+                            Electronics Section,<br>
+                            Alaba International Market,<br>
+                            Ojo, Lagos State, Nigeria.
+                        </p>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=Shop+B51+Electronics+Section+Alaba+International+Market+Ojo+Lagos+Nigeria"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            View Branch Office Location
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+
+                <iframe
+                class="contact-map"
+                src="https://maps.google.com/maps?q=Alaba%20International%20Market%2C%20Ojo%2C%20Lagos%2C%20Nigeria&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Alaba International Market, Ojo, Lagos">
+                </iframe>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SECTION 7: FINAL CALL TO ACTION
+        ===================================== -->
+
+        <section class="contact-cta">
+
+            <div class="contact-container">
+
+                <h2>
+                    Have a Project or Business Enquiry?
+                </h2>
+
+                <p>
+                    Let's work together to turn your requirements
+                    into practical and dependable solutions.
+                    Contact CORNETICAL GLOBAL LIMITED today.
+                </p>
+
+                <a href="https://wa.me/2349051916077"
+                class="contact-btn"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Chat With CGL
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         CGL FOOTER
+    ===================================== -->
+
+    <footer class="contact-footer">
+
+        <p>
+            <strong>CORNETICAL GLOBAL LIMITED</strong>
+        </p>
+
+        <p>IN YOUR INTEREST</p>
+
+        <p>
+            Project Consultancy &amp; Technical Solutions Provider
+        </p>
+
+        <p>
+            &copy; 2026 CORNETICAL GLOBAL LIMITED.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+
+    <!-- =====================================
+         CONTACT FORM WHATSAPP FUNCTION
+    ===================================== -->
+
+    <script>
+
+        document.getElementById("cglContactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name =
+                document.getElementById("contactName").value.trim();
+
+            const phone =
+                document.getElementById("contactPhone").value.trim();
+
+            const email =
+                document.getElementById("contactEmail").value.trim();
+
+            const subject =
+                document.getElementById("contactSubject").value;
+
+            const message =
+                document.getElementById("contactMessage").value.trim();
+
+
+            const whatsappMessage =
+                "Hello CORNETICAL GLOBAL LIMITED,%0A%0A" +
+
+                "*NEW WEBSITE ENQUIRY*%0A%0A" +
+
+                "*Name:* " + encodeURIComponent(name) + "%0A" +
+
+                "*Phone:* " + encodeURIComponent(phone) + "%0A" +
+
+                "*Email:* " + encodeURIComponent(email || "Not provided") + "%0A" +
+
+                "*Subject:* " + encodeURIComponent(subject) + "%0A%0A" +
+
+                "*Message:*%0A" + encodeURIComponent(message);
+
+
+            const whatsappURL =
+                "https://wa.me/2349051916077?text=" + whatsappMessage;
+
+
+            window.open(whatsappURL, "_blank");
+
+        });
+
+    </script>
+
+
+</body>
+</html>
