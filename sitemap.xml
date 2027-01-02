@@ -1,96 +1,166 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- MAIN WEBSITE PAGES -->
   <url>
     <loc>https://cglofficial.com/</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/about.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products.html</loc>
   </url>
+  <url>
+    <loc>https://cglofficial.com/solar.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/laboratory.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/projects.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/contact.html</loc>
+  </url>
 
+  <!-- ELECTRONICS AND ELECTRICAL APPLIANCES -->
   <url>
     <loc>https://cglofficial.com/products/century_18_inch_rechargeable_mist_standing_fan_frc_45_j.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_18_inch_rechargeable_standing_fan_frc_45_n3.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_1_5hp_inverter_split_air_conditioner.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_8kg_automatic_inverter_dryer_washing_machine.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_8kg_front_load_washing_machine.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_industrial_mist_standing_fan.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/hisense_1_5hp_inverter_split_air_conditioner.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/hisense_541l_side_by_side_inverter_refrigerator_rc_71ws.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/hisense_55a6q_55_inch_uhd_4k_smart_tv.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/hisense_55u6q_55_inch_uled_4k_smart_mini_led_tv.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/snowsea_150l_2_door_refrigerator_bcd166.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/snowsea_600l_double_door_chest_freezer_bd600g.html</loc>
   </url>
-  
   <url>
     <loc>https://cglofficial.com/products/century_caf_8340_f_dual_basket_air_fryer.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_cb_8231_ca_torque_blend_blender.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/qasa_avr_pro_10000i_voltage_regulator.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_cvr_tub_10000va_b_voltage_stabilizer.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/hisense_h25m0ms7hg_25l_microwave_oven.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/lg_ms2535gis_25l_smart_inverter_microwave.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_cch_8330_b_cooker_hood.html</loc>
   </url>
-
   <url>
     <loc>https://cglofficial.com/products/century_cfp_8251_a_food_processor.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/hisense_ax3100q_500w_soundbar.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/firman_eco_10990es_petrol_generator.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/qasa_5kva_wall_mount_stabilizer.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/perkins_sp30_30kva_soundproof_diesel_generator.html</loc>
+  </url>
+
+  <!-- CHANDELIERS AND LIGHTING PRODUCTS -->
+  <url>
+    <loc>https://cglofficial.com/products/luxury_multi_tier_gold_white_decorative_glass_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_spiral_cascading_crystal_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_gold_leaf_design_triple_drop_crystal_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_gold_clear_glass_butterfly_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_gold_circular_multi_loop_crystal_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/modern_black_cook_letter_pendant_light.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_gold_square_base_cascading_crystal_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/modern_black_love_letter_pendant_light.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_female_figure_sculptural_led_floor_lamp.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_life_size_white_giraffe_chandelier_lamp.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_amber_smoke_glass_cascading_globe_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/modern_sculptural_led_floor_lamp_with_circular_ring_and_acrobat_figure.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_rectangular_crystal_leaf_cascade_led_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_cascading_crystal_bowl_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_gold_spiral_cascading_crystal_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_gold_crystal_butterfly_cascading_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_sculptural_floor_lamp_black_figure_design.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_multi_tier_gold_white_cascading_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_multi_sphere_crystal_cascade_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_spiral_crystal_cascade_chandelier.html</loc>
+  </url>
+  <url>
+    <loc>https://cglofficial.com/products/luxury_sculptural_led_floor_lamp.html</loc>
   </url>
 
 </urlset>
